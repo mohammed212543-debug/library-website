@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catalog | Campus Library Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Campus Library Hub</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="listings.html" class="active" aria-current="page">Catalog</a></li>
+          <li><a href="suggest.php">Suggest a Book</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h1>Library Catalog</h1>
+    <p>Search by title or author, or filter by subject.</p>
+    <form class="filter-bar" id="filter-form" onsubmit="return false;">
+      <div class="field">
+        <label for="search-input">Search title or author</label>
+        <input type="text" id="search-input" name="search" placeholder="For example: algorithms">
+      </div>
+      <div class="field">
+        <label for="category-select">Subject</label>
+        <select id="category-select" name="category">
+          <option value="">All subjects</option>
+        </select>
+      </div>
+      <button type="button" class="button secondary" id="clear-button">Clear filters</button>
+    </form>
+    <p id="result-count" class="result-count" aria-live="polite"></p>
+    <div id="book-list" class="card-grid"></div>
+    <p id="empty-message" class="notice" hidden>No books match your search. Clear the filters to see the full list.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>Campus Library Hub &middot; Sample data for a course project</p>
+    </div>
+  </footer>
+  <script src="js/listings.js"></script>
+</body>
+</html>
